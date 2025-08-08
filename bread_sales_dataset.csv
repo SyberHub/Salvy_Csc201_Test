@@ -1,0 +1,1001 @@
+Date,Bread Type,Store Location,Cashier,Quantity Sold,Price per Unit,Total Sale,Payment Method
+2024-09-30,Whole Wheat,High Street,Bob,5,3.54,17.7,Cash
+2025-01-02,Baguette,Mall Kiosk,Eli,1,3.16,3.16,Debit Card
+2024-12-29,Sourdough,Mall Kiosk,Eli,3,1.91,5.73,Cash
+2024-08-13,White Bread,Riverside,George,6,1.49,8.94,Mobile Payment
+2024-08-19,Sourdough,High Street,Fiona,7,4.56,31.92,Mobile Payment
+2024-11-11,Multigrain,Uptown,George,4,4.96,19.84,Debit Card
+2024-08-11,Whole Wheat,Riverside,Diana,10,3.39,33.9,Cash
+2025-02-01,Sourdough,Uptown,Alice,7,3.73,26.11,Cash
+2025-06-17,Baguette,Central Market,Fiona,8,2.16,17.28,Debit Card
+2024-11-16,Multigrain,Central Market,Charlie,8,1.27,10.16,Mobile Payment
+2025-01-31,Whole Wheat,Central Market,Charlie,3,1.99,5.97,Debit Card
+2025-02-21,Multigrain,Downtown,Alice,2,4.69,9.38,Credit Card
+2025-03-06,Rye Bread,Downtown,Fiona,4,4.15,16.6,Debit Card
+2025-03-14,Baguette,Central Market,Alice,5,2.77,13.85,Debit Card
+2025-03-11,Ciabatta,Mall Kiosk,Bob,2,2.29,4.58,Credit Card
+2025-02-26,Whole Wheat,Mall Kiosk,Bob,5,2.82,14.1,Cash
+2025-04-21,White Bread,Riverside,Alice,7,2.26,15.82,Credit Card
+2025-02-24,Rye Bread,Central Market,Bob,9,3.56,32.04,Credit Card
+2025-06-21,Baguette,Mall Kiosk,Alice,10,4.91,49.1,Credit Card
+2024-10-17,Baguette,Mall Kiosk,Bob,5,4.6,23.0,Credit Card
+2025-07-25,Whole Wheat,Central Market,Eli,1,2.68,2.68,Mobile Payment
+2024-11-12,Multigrain,High Street,Charlie,8,2.22,17.76,Credit Card
+2025-07-27,Sourdough,Suburban,Fiona,8,4.42,35.36,Cash
+2025-03-18,Multigrain,High Street,Fiona,10,1.8,18.0,Credit Card
+2025-05-13,Rye Bread,Riverside,Bob,6,3.35,20.1,Cash
+2025-02-11,White Bread,Downtown,Bob,7,4.36,30.52,Cash
+2025-06-13,Sourdough,Mall Kiosk,Alice,8,1.67,13.36,Cash
+2024-09-18,Rye Bread,Downtown,George,1,3.65,3.65,Cash
+2025-07-12,Multigrain,Riverside,Bob,5,3.3,16.5,Cash
+2025-03-05,Multigrain,Central Market,Charlie,3,4.61,13.83,Credit Card
+2025-04-21,Sourdough,Suburban,Fiona,10,2.11,21.1,Credit Card
+2025-06-16,Baguette,Riverside,Charlie,3,1.55,4.65,Debit Card
+2025-06-04,Multigrain,High Street,Eli,9,4.03,36.27,Credit Card
+2025-07-21,Baguette,Central Market,Eli,5,1.3,6.5,Mobile Payment
+2024-08-26,Rye Bread,Downtown,Alice,3,4.54,13.62,Mobile Payment
+2024-10-04,Ciabatta,Mall Kiosk,George,9,2.51,22.59,Debit Card
+2024-08-18,Baguette,Riverside,Diana,5,2.0,10.0,Cash
+2024-12-01,Rye Bread,Mall Kiosk,Charlie,6,4.27,25.62,Credit Card
+2025-04-04,Multigrain,Central Market,Eli,1,4.75,4.75,Debit Card
+2024-08-23,Whole Wheat,Central Market,Eli,8,2.87,22.96,Mobile Payment
+2024-10-11,Baguette,Uptown,Charlie,4,2.43,9.72,Credit Card
+2025-08-06,White Bread,Uptown,Fiona,2,4.77,9.54,Mobile Payment
+2024-11-29,Sourdough,Suburban,Diana,5,1.29,6.45,Cash
+2024-09-04,Rye Bread,Uptown,Diana,5,4.9,24.5,Cash
+2024-09-18,Whole Wheat,Suburban,Charlie,4,4.18,16.72,Cash
+2024-10-24,Baguette,Suburban,George,3,4.4,13.2,Debit Card
+2024-10-10,Whole Wheat,Central Market,Charlie,10,1.12,11.2,Credit Card
+2025-03-16,Baguette,High Street,Alice,10,4.29,42.9,Credit Card
+2025-02-22,Ciabatta,Riverside,Bob,1,1.31,1.31,Mobile Payment
+2024-11-28,Rye Bread,Central Market,Fiona,2,1.21,2.42,Debit Card
+2025-06-03,Sourdough,Mall Kiosk,Fiona,3,1.39,4.17,Cash
+2025-06-20,Whole Wheat,High Street,Diana,2,4.95,9.9,Debit Card
+2025-07-22,Whole Wheat,Downtown,Diana,3,1.99,5.97,Cash
+2024-09-19,Rye Bread,Suburban,Eli,1,1.78,1.78,Debit Card
+2024-08-16,Rye Bread,Uptown,George,9,4.95,44.55,Mobile Payment
+2025-02-26,Ciabatta,Uptown,Alice,2,4.45,8.9,Mobile Payment
+2025-06-22,White Bread,Downtown,George,4,3.65,14.6,Mobile Payment
+2025-01-29,Multigrain,Riverside,Eli,3,1.96,5.88,Mobile Payment
+2025-06-30,Baguette,High Street,Bob,10,2.56,25.6,Mobile Payment
+2024-08-30,Rye Bread,Uptown,Fiona,2,4.92,9.84,Mobile Payment
+2025-06-19,Rye Bread,Downtown,Charlie,5,2.8,14.0,Credit Card
+2025-04-18,Rye Bread,Central Market,Eli,9,1.71,15.39,Debit Card
+2025-02-21,Multigrain,Downtown,Diana,2,2.13,4.26,Cash
+2025-02-26,Multigrain,Riverside,Charlie,8,2.62,20.96,Cash
+2024-12-02,White Bread,Riverside,Charlie,9,2.32,20.88,Cash
+2025-02-11,Sourdough,Central Market,Bob,10,4.4,44.0,Mobile Payment
+2025-03-15,Whole Wheat,Central Market,Fiona,3,2.0,6.0,Mobile Payment
+2025-03-14,Ciabatta,Riverside,Alice,9,4.43,39.87,Mobile Payment
+2025-05-27,Whole Wheat,Central Market,Alice,6,1.92,11.52,Mobile Payment
+2024-12-20,Rye Bread,Downtown,Eli,8,2.66,21.28,Debit Card
+2025-04-04,Baguette,Riverside,Fiona,10,3.31,33.1,Mobile Payment
+2025-06-19,Baguette,Suburban,Charlie,6,1.49,8.94,Debit Card
+2024-10-13,Baguette,Riverside,Charlie,2,4.84,9.68,Debit Card
+2024-10-28,Sourdough,Suburban,Eli,2,2.1,4.2,Cash
+2025-01-21,Multigrain,High Street,Charlie,7,4.96,34.72,Debit Card
+2024-12-08,Ciabatta,High Street,Bob,6,3.06,18.36,Debit Card
+2025-07-09,Baguette,Suburban,Fiona,9,3.78,34.02,Cash
+2024-09-08,Baguette,Mall Kiosk,Diana,2,2.59,5.18,Mobile Payment
+2024-09-17,Whole Wheat,High Street,George,7,4.04,28.28,Credit Card
+2024-09-09,Rye Bread,Suburban,Fiona,9,1.06,9.54,Debit Card
+2024-09-12,Multigrain,Suburban,Bob,8,1.91,15.28,Debit Card
+2024-11-28,Ciabatta,Suburban,Charlie,7,4.98,34.86,Debit Card
+2025-05-06,White Bread,Riverside,Alice,3,1.42,4.26,Debit Card
+2024-09-22,Ciabatta,Suburban,George,3,3.9,11.7,Cash
+2025-03-28,Multigrain,Central Market,Charlie,8,2.29,18.32,Credit Card
+2025-07-16,Whole Wheat,Mall Kiosk,Charlie,6,4.8,28.8,Credit Card
+2024-11-26,Baguette,Uptown,Alice,3,3.67,11.01,Cash
+2024-10-16,Ciabatta,Riverside,George,6,2.56,15.36,Credit Card
+2024-10-30,Rye Bread,Riverside,Bob,10,4.16,41.6,Debit Card
+2024-10-01,Sourdough,Central Market,George,4,4.91,19.64,Credit Card
+2025-07-22,Baguette,Uptown,Diana,8,4.31,34.48,Mobile Payment
+2024-12-04,Baguette,Riverside,Eli,6,2.74,16.44,Mobile Payment
+2025-05-09,Baguette,Mall Kiosk,Fiona,8,2.84,22.72,Mobile Payment
+2025-01-09,Baguette,High Street,Diana,1,1.2,1.2,Cash
+2024-11-15,Whole Wheat,Suburban,Alice,3,3.47,10.41,Debit Card
+2024-09-29,Rye Bread,High Street,Diana,1,4.32,4.32,Credit Card
+2025-01-31,Sourdough,Central Market,Bob,9,2.18,19.62,Mobile Payment
+2025-08-03,Ciabatta,Central Market,Alice,9,3.05,27.45,Debit Card
+2025-07-22,White Bread,Riverside,Diana,8,4.25,34.0,Mobile Payment
+2025-02-18,Baguette,Downtown,Eli,5,1.71,8.55,Cash
+2024-10-15,White Bread,Mall Kiosk,Bob,6,3.32,19.92,Credit Card
+2025-07-18,Multigrain,Uptown,George,6,1.37,8.22,Cash
+2024-12-16,Baguette,Riverside,George,10,2.8,28.0,Credit Card
+2025-02-08,Multigrain,Uptown,Charlie,5,2.03,10.15,Credit Card
+2025-06-01,Baguette,High Street,Charlie,9,3.21,28.89,Credit Card
+2025-02-22,Whole Wheat,Downtown,Eli,9,3.53,31.77,Mobile Payment
+2024-09-09,Ciabatta,Uptown,George,1,2.81,2.81,Credit Card
+2025-06-14,Multigrain,Suburban,Charlie,1,3.45,3.45,Cash
+2025-04-06,White Bread,Downtown,Alice,1,3.52,3.52,Cash
+2025-05-31,Rye Bread,Riverside,George,9,3.64,32.76,Credit Card
+2025-04-22,Rye Bread,Riverside,Bob,2,3.4,6.8,Credit Card
+2025-01-19,Rye Bread,Suburban,Charlie,6,4.84,29.04,Credit Card
+2025-02-15,Rye Bread,Riverside,Bob,3,4.53,13.59,Credit Card
+2025-04-26,Sourdough,High Street,Alice,5,3.9,19.5,Debit Card
+2025-04-18,Baguette,Central Market,Eli,6,1.4,8.4,Debit Card
+2025-04-13,Multigrain,Suburban,Charlie,9,3.88,34.92,Debit Card
+2025-04-24,Sourdough,Riverside,George,2,1.01,2.02,Cash
+2025-04-19,Sourdough,Downtown,George,8,2.54,20.32,Credit Card
+2024-12-02,Ciabatta,Mall Kiosk,Eli,7,3.24,22.68,Mobile Payment
+2025-03-21,Ciabatta,Mall Kiosk,Diana,7,1.36,9.52,Credit Card
+2024-08-16,Whole Wheat,Riverside,Alice,8,1.18,9.44,Cash
+2024-09-27,Rye Bread,Downtown,Charlie,8,2.98,23.84,Mobile Payment
+2025-07-11,Rye Bread,Mall Kiosk,George,5,2.22,11.1,Debit Card
+2024-09-08,Sourdough,Downtown,Fiona,6,2.13,12.78,Credit Card
+2025-01-31,Ciabatta,Riverside,Bob,7,2.21,15.47,Cash
+2025-06-20,Baguette,Downtown,Fiona,7,4.76,33.32,Debit Card
+2024-12-25,Whole Wheat,High Street,Bob,1,3.78,3.78,Cash
+2025-05-30,Multigrain,Suburban,Charlie,8,4.08,32.64,Mobile Payment
+2024-12-15,Baguette,Uptown,Diana,5,1.46,7.3,Mobile Payment
+2025-03-12,Multigrain,Mall Kiosk,Eli,4,2.66,10.64,Credit Card
+2025-02-14,White Bread,High Street,Fiona,8,3.68,29.44,Cash
+2025-06-24,Multigrain,Central Market,Charlie,7,4.34,30.38,Mobile Payment
+2025-04-19,Whole Wheat,Riverside,Charlie,8,4.5,36.0,Credit Card
+2025-04-03,Multigrain,Mall Kiosk,George,4,4.75,19.0,Cash
+2025-07-08,Baguette,Mall Kiosk,Bob,7,4.68,32.76,Cash
+2024-12-30,White Bread,Riverside,Eli,8,1.82,14.56,Debit Card
+2025-02-13,Baguette,Uptown,Fiona,2,4.74,9.48,Mobile Payment
+2024-09-18,Ciabatta,Riverside,Charlie,10,1.93,19.3,Mobile Payment
+2025-03-30,Rye Bread,Mall Kiosk,George,6,4.52,27.12,Cash
+2024-10-03,Rye Bread,Uptown,Charlie,8,2.39,19.12,Credit Card
+2025-03-24,Sourdough,Mall Kiosk,Diana,3,3.35,10.05,Debit Card
+2024-10-14,Baguette,Mall Kiosk,Eli,3,4.41,13.23,Debit Card
+2024-11-10,Ciabatta,Uptown,Alice,10,2.32,23.2,Cash
+2025-05-03,Whole Wheat,High Street,Alice,4,3.21,12.84,Credit Card
+2025-01-16,White Bread,Mall Kiosk,Eli,5,2.23,11.15,Credit Card
+2025-06-11,Baguette,Downtown,Eli,3,2.34,7.02,Cash
+2024-09-11,Ciabatta,Suburban,Bob,4,1.94,7.76,Mobile Payment
+2025-03-14,Multigrain,Suburban,Eli,3,2.06,6.18,Credit Card
+2025-05-07,Rye Bread,Mall Kiosk,Fiona,7,2.7,18.9,Credit Card
+2025-03-23,Rye Bread,Central Market,George,1,4.14,4.14,Credit Card
+2025-06-07,Whole Wheat,Central Market,Eli,6,1.42,8.52,Debit Card
+2024-09-14,Multigrain,Mall Kiosk,Fiona,5,2.87,14.35,Mobile Payment
+2025-05-05,Baguette,Mall Kiosk,Charlie,7,3.34,23.38,Debit Card
+2025-06-04,Multigrain,Uptown,Fiona,6,1.31,7.86,Mobile Payment
+2025-06-29,Ciabatta,Central Market,Charlie,6,4.77,28.62,Mobile Payment
+2025-04-10,Multigrain,Suburban,Diana,8,1.45,11.6,Debit Card
+2024-08-31,Whole Wheat,High Street,Bob,2,2.71,5.42,Cash
+2025-02-14,Multigrain,High Street,Diana,4,4.17,16.68,Debit Card
+2025-07-21,Rye Bread,Mall Kiosk,Bob,3,4.0,12.0,Mobile Payment
+2024-09-12,Whole Wheat,Suburban,Alice,10,4.59,45.9,Mobile Payment
+2025-02-20,Ciabatta,Mall Kiosk,Charlie,3,3.73,11.19,Debit Card
+2024-12-03,Whole Wheat,Uptown,Charlie,5,3.42,17.1,Mobile Payment
+2025-04-13,Ciabatta,Downtown,Diana,1,2.55,2.55,Credit Card
+2024-12-03,White Bread,Suburban,Bob,8,2.56,20.48,Debit Card
+2025-07-06,Multigrain,Downtown,Eli,2,4.65,9.3,Credit Card
+2024-09-15,Baguette,Uptown,George,8,1.33,10.64,Cash
+2025-01-22,Rye Bread,Central Market,Fiona,6,1.59,9.54,Cash
+2025-07-17,Whole Wheat,Uptown,Diana,3,3.87,11.61,Mobile Payment
+2025-06-14,Sourdough,Downtown,Bob,6,2.17,13.02,Credit Card
+2025-04-29,Rye Bread,Central Market,Diana,5,4.68,23.4,Mobile Payment
+2024-12-18,Baguette,Suburban,George,9,2.04,18.36,Cash
+2025-02-19,Rye Bread,Uptown,Alice,10,4.7,47.0,Debit Card
+2024-12-08,Whole Wheat,Suburban,Alice,10,1.23,12.3,Cash
+2024-09-24,White Bread,Suburban,Fiona,7,2.95,20.65,Cash
+2025-07-12,Multigrain,Uptown,Eli,1,2.27,2.27,Mobile Payment
+2025-01-19,White Bread,High Street,Fiona,8,2.19,17.52,Mobile Payment
+2024-08-20,Whole Wheat,Central Market,Eli,10,1.41,14.1,Credit Card
+2025-07-10,Baguette,Central Market,Fiona,8,1.16,9.28,Debit Card
+2025-04-18,Baguette,Downtown,Fiona,10,2.62,26.2,Cash
+2024-10-19,Multigrain,High Street,Diana,7,3.12,21.84,Cash
+2025-03-04,Sourdough,Central Market,Diana,7,2.08,14.56,Credit Card
+2025-02-10,Baguette,Uptown,Diana,5,2.84,14.2,Mobile Payment
+2025-03-29,White Bread,Mall Kiosk,Diana,1,1.59,1.59,Debit Card
+2025-04-22,Ciabatta,Downtown,Alice,4,3.2,12.8,Mobile Payment
+2025-05-03,Sourdough,Central Market,George,7,1.89,13.23,Credit Card
+2025-06-02,Baguette,Riverside,Charlie,4,3.15,12.6,Mobile Payment
+2025-05-04,Baguette,Downtown,Diana,4,1.75,7.0,Cash
+2025-01-07,Baguette,Uptown,George,9,3.33,29.97,Cash
+2024-08-09,Baguette,Central Market,Alice,10,2.49,24.9,Debit Card
+2025-08-01,Sourdough,High Street,Alice,8,1.68,13.44,Cash
+2024-11-07,Whole Wheat,Riverside,Bob,7,1.16,8.12,Cash
+2025-08-03,Baguette,Mall Kiosk,Diana,3,4.85,14.55,Debit Card
+2025-07-19,Baguette,Mall Kiosk,Eli,2,4.91,9.82,Cash
+2025-03-24,Multigrain,Riverside,Alice,7,2.25,15.75,Credit Card
+2025-06-16,White Bread,Central Market,Bob,7,3.5,24.5,Credit Card
+2024-12-13,Whole Wheat,High Street,Bob,5,1.8,9.0,Debit Card
+2025-03-02,Multigrain,Suburban,Diana,4,4.43,17.72,Debit Card
+2024-10-02,Ciabatta,Mall Kiosk,Charlie,6,2.67,16.02,Cash
+2024-09-01,Ciabatta,Mall Kiosk,Fiona,1,4.66,4.66,Debit Card
+2024-12-22,Whole Wheat,High Street,Diana,4,2.12,8.48,Mobile Payment
+2025-08-05,Whole Wheat,Mall Kiosk,Diana,9,2.7,24.3,Mobile Payment
+2025-07-13,Ciabatta,Suburban,Bob,1,1.94,1.94,Cash
+2025-04-14,White Bread,Riverside,George,7,3.3,23.1,Cash
+2024-09-17,Rye Bread,Mall Kiosk,Bob,3,1.29,3.87,Debit Card
+2025-01-12,White Bread,Mall Kiosk,Fiona,8,4.74,37.92,Debit Card
+2024-11-28,Multigrain,Suburban,Bob,2,3.27,6.54,Credit Card
+2024-11-04,White Bread,Uptown,Alice,8,1.19,9.52,Debit Card
+2025-03-27,Sourdough,Downtown,Charlie,6,1.25,7.5,Mobile Payment
+2024-10-10,Rye Bread,Riverside,George,3,2.81,8.43,Credit Card
+2024-10-17,Ciabatta,Uptown,Eli,3,2.31,6.93,Mobile Payment
+2024-12-10,Rye Bread,Mall Kiosk,Bob,10,1.82,18.2,Credit Card
+2024-11-05,Baguette,Riverside,Charlie,7,1.95,13.65,Cash
+2025-08-07,Whole Wheat,Mall Kiosk,Bob,7,1.61,11.27,Cash
+2024-09-10,Rye Bread,Suburban,George,10,3.67,36.7,Mobile Payment
+2025-07-22,Whole Wheat,Mall Kiosk,Bob,10,1.71,17.1,Mobile Payment
+2024-10-21,Baguette,Suburban,Diana,9,2.77,24.93,Cash
+2025-04-19,Multigrain,Downtown,Diana,7,3.54,24.78,Cash
+2025-04-29,Ciabatta,Suburban,Alice,9,3.65,32.85,Debit Card
+2025-04-05,Whole Wheat,Suburban,Bob,2,1.16,2.32,Mobile Payment
+2024-10-06,Multigrain,Downtown,Fiona,4,1.74,6.96,Credit Card
+2024-12-29,Sourdough,High Street,Charlie,8,3.24,25.92,Debit Card
+2025-03-09,Sourdough,High Street,Fiona,9,2.46,22.14,Credit Card
+2025-02-25,Rye Bread,Suburban,Bob,10,3.41,34.1,Credit Card
+2025-08-08,Rye Bread,Suburban,Diana,3,2.32,6.96,Mobile Payment
+2024-12-29,White Bread,High Street,Alice,8,4.23,33.84,Credit Card
+2024-08-20,Rye Bread,High Street,Fiona,5,3.81,19.05,Cash
+2024-10-16,Ciabatta,Uptown,George,7,4.53,31.71,Mobile Payment
+2025-03-03,Multigrain,Riverside,George,10,4.94,49.4,Credit Card
+2025-03-10,Rye Bread,Suburban,Bob,8,2.91,23.28,Cash
+2025-05-20,Whole Wheat,Uptown,Charlie,7,4.57,31.99,Mobile Payment
+2025-05-14,Ciabatta,Central Market,Diana,9,1.01,9.09,Credit Card
+2024-11-10,White Bread,Central Market,Bob,1,3.42,3.42,Cash
+2025-04-27,Baguette,High Street,Charlie,4,2.8,11.2,Credit Card
+2024-12-02,White Bread,High Street,Fiona,6,2.5,15.0,Mobile Payment
+2024-08-30,White Bread,Mall Kiosk,Bob,1,1.07,1.07,Cash
+2025-03-27,Whole Wheat,Downtown,Alice,10,1.91,19.1,Mobile Payment
+2024-10-25,Rye Bread,Central Market,Charlie,2,4.74,9.48,Cash
+2025-05-14,Whole Wheat,Uptown,Diana,4,3.53,14.12,Debit Card
+2025-02-04,Baguette,High Street,George,2,1.27,2.54,Credit Card
+2025-03-07,Sourdough,High Street,Diana,1,4.09,4.09,Debit Card
+2025-04-01,White Bread,Mall Kiosk,George,8,4.39,35.12,Cash
+2024-09-08,Whole Wheat,Downtown,Alice,5,1.5,7.5,Debit Card
+2025-01-25,Multigrain,Suburban,Fiona,6,4.98,29.88,Debit Card
+2025-08-04,White Bread,High Street,Fiona,9,3.67,33.03,Credit Card
+2025-01-06,Sourdough,Downtown,Eli,4,1.51,6.04,Cash
+2025-02-01,Multigrain,Mall Kiosk,Bob,6,1.46,8.76,Mobile Payment
+2025-01-09,White Bread,High Street,Charlie,7,2.77,19.39,Credit Card
+2025-07-22,Baguette,High Street,Charlie,1,3.39,3.39,Credit Card
+2025-01-23,Multigrain,Downtown,Eli,4,4.04,16.16,Debit Card
+2024-08-26,Rye Bread,Central Market,Eli,7,3.07,21.49,Cash
+2025-07-06,White Bread,Uptown,Fiona,8,2.17,17.36,Cash
+2024-08-29,Rye Bread,Suburban,Diana,1,4.26,4.26,Debit Card
+2024-12-03,White Bread,Riverside,Fiona,7,1.66,11.62,Credit Card
+2024-12-20,Ciabatta,Suburban,Bob,10,1.7,17.0,Cash
+2024-11-04,Multigrain,Central Market,George,9,1.9,17.1,Mobile Payment
+2024-11-24,Whole Wheat,High Street,Alice,1,3.61,3.61,Cash
+2024-11-11,Ciabatta,Central Market,George,9,3.07,27.63,Cash
+2025-04-18,Multigrain,Central Market,Charlie,2,1.16,2.32,Mobile Payment
+2024-10-26,White Bread,Uptown,George,4,4.06,16.24,Debit Card
+2025-02-21,White Bread,Downtown,Fiona,3,2.79,8.37,Cash
+2024-12-10,Baguette,Central Market,Eli,3,3.46,10.38,Cash
+2025-03-22,Sourdough,Mall Kiosk,Charlie,8,1.75,14.0,Debit Card
+2025-06-14,Sourdough,High Street,Alice,9,4.45,40.05,Cash
+2024-08-21,Baguette,Mall Kiosk,Charlie,1,3.75,3.75,Debit Card
+2024-08-18,Sourdough,Downtown,Charlie,3,1.18,3.54,Cash
+2024-09-26,Rye Bread,Mall Kiosk,Eli,3,2.41,7.23,Cash
+2025-05-26,Whole Wheat,Uptown,Eli,4,4.63,18.52,Credit Card
+2025-01-12,Whole Wheat,Central Market,Alice,7,4.09,28.63,Mobile Payment
+2024-10-26,White Bread,Suburban,Charlie,3,4.73,14.19,Mobile Payment
+2024-10-04,Whole Wheat,Downtown,Eli,5,1.35,6.75,Debit Card
+2024-10-17,Multigrain,Downtown,Bob,5,3.2,16.0,Credit Card
+2025-05-13,Baguette,Central Market,Alice,3,2.24,6.72,Mobile Payment
+2024-11-02,Whole Wheat,High Street,Fiona,1,4.99,4.99,Cash
+2024-09-03,Rye Bread,Downtown,Fiona,10,1.87,18.7,Credit Card
+2025-07-20,Multigrain,Riverside,Alice,6,1.75,10.5,Cash
+2024-08-09,Multigrain,High Street,George,8,1.08,8.64,Cash
+2024-08-18,Multigrain,Uptown,Alice,1,1.24,1.24,Debit Card
+2025-05-16,Multigrain,Downtown,Diana,1,4.85,4.85,Cash
+2024-09-01,Sourdough,Downtown,Diana,2,2.75,5.5,Mobile Payment
+2024-10-19,Sourdough,Riverside,Bob,4,1.33,5.32,Credit Card
+2025-08-02,Whole Wheat,Mall Kiosk,Bob,6,2.05,12.3,Mobile Payment
+2025-02-03,Ciabatta,Downtown,Alice,8,4.18,33.44,Cash
+2025-06-18,Multigrain,Mall Kiosk,Diana,9,1.56,14.04,Cash
+2025-07-03,White Bread,High Street,Charlie,10,1.25,12.5,Debit Card
+2025-02-12,Baguette,Riverside,Fiona,10,1.03,10.3,Debit Card
+2025-01-14,Whole Wheat,Mall Kiosk,George,10,4.08,40.8,Cash
+2025-05-19,Baguette,High Street,Alice,3,3.31,9.93,Debit Card
+2025-01-28,Rye Bread,Central Market,Eli,1,2.79,2.79,Credit Card
+2025-04-20,Multigrain,Uptown,Charlie,3,4.45,13.35,Debit Card
+2025-04-04,Multigrain,High Street,Bob,9,1.41,12.69,Mobile Payment
+2024-10-20,Multigrain,High Street,Fiona,5,1.79,8.95,Mobile Payment
+2025-04-17,White Bread,Suburban,Bob,3,1.85,5.55,Mobile Payment
+2024-09-30,Baguette,High Street,Fiona,9,3.66,32.94,Debit Card
+2024-11-15,Rye Bread,Mall Kiosk,Eli,7,4.93,34.51,Debit Card
+2025-07-02,Rye Bread,Suburban,Alice,6,2.95,17.7,Credit Card
+2024-10-22,White Bread,Riverside,Charlie,9,1.43,12.87,Credit Card
+2024-11-12,Ciabatta,High Street,Charlie,7,3.02,21.14,Mobile Payment
+2025-05-27,Rye Bread,Uptown,Charlie,1,2.21,2.21,Cash
+2025-05-19,Sourdough,Central Market,Fiona,3,4.39,13.17,Debit Card
+2025-06-13,Baguette,Central Market,Bob,10,4.6,46.0,Debit Card
+2024-10-28,Multigrain,Central Market,Diana,3,3.85,11.55,Credit Card
+2025-04-03,Whole Wheat,Riverside,Diana,10,3.06,30.6,Mobile Payment
+2025-05-22,Whole Wheat,Downtown,George,1,1.42,1.42,Cash
+2024-10-02,Whole Wheat,Central Market,Diana,4,3.64,14.56,Mobile Payment
+2024-12-31,Whole Wheat,Downtown,Charlie,8,4.1,32.8,Mobile Payment
+2024-09-11,Ciabatta,Suburban,Bob,3,3.99,11.97,Mobile Payment
+2025-01-20,Multigrain,Central Market,George,8,3.75,30.0,Debit Card
+2024-08-31,White Bread,Uptown,Diana,10,4.57,45.7,Credit Card
+2025-05-25,Baguette,Mall Kiosk,George,8,1.87,14.96,Debit Card
+2024-10-22,Rye Bread,Mall Kiosk,Alice,7,3.7,25.9,Credit Card
+2025-02-22,Whole Wheat,Mall Kiosk,Bob,1,1.89,1.89,Cash
+2024-09-25,White Bread,Central Market,George,3,2.84,8.52,Mobile Payment
+2024-10-16,Rye Bread,Mall Kiosk,Charlie,5,2.01,10.05,Debit Card
+2024-10-25,Baguette,High Street,Eli,7,2.86,20.02,Debit Card
+2025-03-02,Multigrain,Uptown,Eli,1,4.02,4.02,Cash
+2025-02-08,Ciabatta,Riverside,Diana,3,2.58,7.74,Credit Card
+2025-04-18,Sourdough,Downtown,Diana,10,2.65,26.5,Debit Card
+2025-07-06,Whole Wheat,Downtown,Fiona,9,2.39,21.51,Credit Card
+2025-03-13,Multigrain,Mall Kiosk,Diana,7,3.16,22.12,Debit Card
+2025-06-11,White Bread,High Street,Diana,10,4.86,48.6,Cash
+2024-12-11,Ciabatta,Uptown,Eli,2,4.68,9.36,Debit Card
+2025-04-27,Rye Bread,High Street,George,2,2.45,4.9,Cash
+2024-08-19,Baguette,Central Market,George,7,4.26,29.82,Cash
+2024-12-05,Whole Wheat,Central Market,Diana,10,3.57,35.7,Credit Card
+2025-02-04,Whole Wheat,Downtown,Eli,6,1.99,11.94,Cash
+2024-11-04,Ciabatta,Uptown,Diana,6,2.83,16.98,Cash
+2025-07-21,Ciabatta,Uptown,Alice,1,2.35,2.35,Credit Card
+2024-10-11,Rye Bread,Downtown,George,9,1.46,13.14,Cash
+2024-08-16,Whole Wheat,Downtown,Charlie,4,1.57,6.28,Cash
+2025-06-17,Sourdough,Mall Kiosk,Eli,10,4.85,48.5,Credit Card
+2025-05-09,Rye Bread,Uptown,Charlie,6,3.71,22.26,Mobile Payment
+2024-10-02,White Bread,Suburban,Alice,7,1.57,10.99,Mobile Payment
+2024-10-19,White Bread,Uptown,Fiona,5,2.85,14.25,Debit Card
+2025-06-22,Whole Wheat,High Street,Charlie,4,1.95,7.8,Debit Card
+2025-06-26,Whole Wheat,Uptown,Diana,4,2.26,9.04,Mobile Payment
+2025-08-07,Rye Bread,Central Market,Diana,8,3.68,29.44,Credit Card
+2025-02-20,White Bread,Mall Kiosk,Bob,4,2.43,9.72,Mobile Payment
+2025-05-10,Multigrain,Riverside,Charlie,10,1.63,16.3,Cash
+2025-08-01,Whole Wheat,Riverside,Fiona,2,4.56,9.12,Cash
+2024-08-26,Whole Wheat,High Street,Diana,6,2.22,13.32,Debit Card
+2025-08-07,Ciabatta,Suburban,Bob,10,1.9,19.0,Debit Card
+2025-06-14,Ciabatta,Riverside,George,6,4.59,27.54,Cash
+2024-10-21,Multigrain,Central Market,Fiona,7,1.01,7.07,Debit Card
+2025-07-25,Sourdough,Central Market,Bob,7,2.12,14.84,Debit Card
+2025-05-20,Baguette,Downtown,George,5,1.52,7.6,Debit Card
+2024-11-27,Baguette,Riverside,Eli,8,4.93,39.44,Mobile Payment
+2024-11-17,Multigrain,Downtown,Charlie,5,4.87,24.35,Credit Card
+2025-08-02,Ciabatta,High Street,Bob,8,3.87,30.96,Credit Card
+2025-06-29,Baguette,Central Market,Alice,10,3.33,33.3,Cash
+2025-06-25,Baguette,Suburban,Eli,1,2.25,2.25,Debit Card
+2024-09-21,Ciabatta,Mall Kiosk,Alice,1,3.73,3.73,Mobile Payment
+2024-11-23,Rye Bread,Downtown,Bob,8,3.49,27.92,Cash
+2024-11-05,Whole Wheat,Suburban,Fiona,1,4.61,4.61,Debit Card
+2024-12-31,Ciabatta,Mall Kiosk,Bob,7,2.89,20.23,Cash
+2025-03-12,Baguette,Downtown,Alice,6,2.66,15.96,Debit Card
+2024-10-15,White Bread,Uptown,Fiona,6,2.27,13.62,Credit Card
+2025-03-22,Sourdough,Downtown,Alice,2,4.13,8.26,Mobile Payment
+2025-02-15,Baguette,Central Market,Eli,8,4.17,33.36,Mobile Payment
+2024-08-08,White Bread,High Street,Eli,10,1.56,15.6,Mobile Payment
+2025-04-26,Multigrain,Riverside,George,7,4.18,29.26,Credit Card
+2024-11-13,White Bread,High Street,Diana,7,3.66,25.62,Debit Card
+2025-06-20,Baguette,High Street,Diana,6,3.1,18.6,Cash
+2025-03-27,Baguette,Downtown,Eli,6,1.57,9.42,Credit Card
+2025-07-31,Multigrain,Central Market,Charlie,7,4.23,29.61,Mobile Payment
+2025-08-03,Sourdough,Central Market,Eli,4,3.06,12.24,Mobile Payment
+2025-07-21,Ciabatta,Suburban,Bob,7,4.86,34.02,Debit Card
+2025-02-18,Multigrain,Riverside,Diana,3,1.46,4.38,Mobile Payment
+2025-05-20,Sourdough,Central Market,George,5,3.09,15.45,Credit Card
+2025-04-12,Whole Wheat,Riverside,Bob,1,4.05,4.05,Mobile Payment
+2024-09-10,Baguette,Downtown,Diana,4,2.43,9.72,Credit Card
+2024-09-03,Whole Wheat,High Street,Diana,1,2.32,2.32,Mobile Payment
+2024-11-27,Ciabatta,Central Market,Eli,9,2.75,24.75,Cash
+2024-10-01,White Bread,Mall Kiosk,Diana,5,3.07,15.35,Debit Card
+2024-09-18,White Bread,High Street,Bob,2,3.76,7.52,Credit Card
+2025-01-22,Whole Wheat,Suburban,Bob,7,2.82,19.74,Credit Card
+2025-01-08,Ciabatta,Uptown,Fiona,5,2.83,14.15,Mobile Payment
+2025-01-10,Sourdough,Central Market,Diana,3,3.46,10.38,Mobile Payment
+2024-10-08,Multigrain,Riverside,Bob,2,1.71,3.42,Cash
+2025-03-02,White Bread,Downtown,Bob,2,1.51,3.02,Mobile Payment
+2025-07-14,White Bread,High Street,Diana,9,3.88,34.92,Credit Card
+2024-08-22,Multigrain,Mall Kiosk,Alice,2,3.73,7.46,Mobile Payment
+2025-02-22,White Bread,Uptown,Diana,8,1.84,14.72,Credit Card
+2025-08-07,Whole Wheat,Downtown,George,5,4.14,20.7,Credit Card
+2024-10-12,Ciabatta,Suburban,Bob,3,3.99,11.97,Cash
+2025-07-20,Whole Wheat,Downtown,Alice,3,3.48,10.44,Credit Card
+2025-03-28,Ciabatta,Riverside,Fiona,10,1.47,14.7,Cash
+2025-03-20,Multigrain,Mall Kiosk,Bob,6,2.78,16.68,Credit Card
+2024-12-15,Multigrain,Mall Kiosk,Eli,10,3.85,38.5,Credit Card
+2024-10-15,Multigrain,Mall Kiosk,Eli,8,2.5,20.0,Debit Card
+2025-04-04,Ciabatta,Mall Kiosk,Charlie,5,2.24,11.2,Cash
+2024-12-12,Baguette,Riverside,Bob,9,2.19,19.71,Cash
+2025-02-23,Whole Wheat,Suburban,Eli,3,3.75,11.25,Debit Card
+2025-03-21,White Bread,High Street,Charlie,10,2.75,27.5,Cash
+2025-02-08,Baguette,Uptown,Alice,1,1.04,1.04,Mobile Payment
+2025-02-03,Rye Bread,Downtown,Fiona,2,1.26,2.52,Credit Card
+2025-04-25,Baguette,Riverside,Charlie,4,4.51,18.04,Cash
+2025-01-14,Rye Bread,High Street,Diana,10,2.53,25.3,Debit Card
+2025-01-25,Baguette,Downtown,Diana,4,2.27,9.08,Debit Card
+2025-07-20,Sourdough,Suburban,Charlie,6,4.0,24.0,Cash
+2024-08-17,White Bread,High Street,Eli,4,4.71,18.84,Debit Card
+2025-04-07,Multigrain,Riverside,Alice,7,3.77,26.39,Credit Card
+2025-02-19,Baguette,Downtown,Charlie,10,4.39,43.9,Debit Card
+2024-12-17,Baguette,High Street,George,9,1.09,9.81,Credit Card
+2024-09-26,Whole Wheat,Mall Kiosk,Bob,4,3.9,15.6,Debit Card
+2025-05-12,Whole Wheat,High Street,George,1,2.32,2.32,Mobile Payment
+2024-10-25,Sourdough,Central Market,Diana,8,1.58,12.64,Credit Card
+2025-04-06,Rye Bread,High Street,George,4,2.95,11.8,Mobile Payment
+2024-09-24,Sourdough,Riverside,Diana,10,3.18,31.8,Credit Card
+2024-10-19,Whole Wheat,Downtown,Diana,10,1.89,18.9,Credit Card
+2025-06-09,Whole Wheat,Downtown,Alice,7,4.76,33.32,Cash
+2025-04-17,Rye Bread,Mall Kiosk,Diana,10,2.14,21.4,Credit Card
+2025-06-30,White Bread,Downtown,Fiona,3,3.17,9.51,Debit Card
+2025-04-30,Whole Wheat,Riverside,Eli,1,4.66,4.66,Credit Card
+2025-05-18,Whole Wheat,Suburban,Eli,1,4.48,4.48,Cash
+2024-10-21,Sourdough,Mall Kiosk,Fiona,5,4.5,22.5,Mobile Payment
+2024-12-06,Baguette,High Street,Bob,9,1.44,12.96,Cash
+2024-11-16,Rye Bread,Uptown,Eli,10,4.19,41.9,Mobile Payment
+2025-06-18,Multigrain,Uptown,Bob,10,3.72,37.2,Mobile Payment
+2024-09-10,Multigrain,High Street,Charlie,5,3.83,19.15,Mobile Payment
+2024-12-03,Whole Wheat,Uptown,George,2,2.9,5.8,Mobile Payment
+2024-09-10,Baguette,Uptown,George,8,4.76,38.08,Debit Card
+2025-05-24,Rye Bread,Riverside,Diana,3,4.49,13.47,Mobile Payment
+2025-07-29,Sourdough,Riverside,Diana,1,1.65,1.65,Credit Card
+2024-10-19,Whole Wheat,High Street,Charlie,9,2.91,26.19,Cash
+2025-02-14,Baguette,Central Market,Fiona,10,4.92,49.2,Cash
+2025-04-06,White Bread,Suburban,Bob,6,4.28,25.68,Credit Card
+2025-04-14,White Bread,Riverside,Alice,2,2.69,5.38,Cash
+2025-06-24,Ciabatta,Downtown,Eli,5,2.74,13.7,Debit Card
+2025-03-05,Ciabatta,Central Market,Diana,3,2.07,6.21,Cash
+2025-04-19,Sourdough,Uptown,Bob,2,2.16,4.32,Credit Card
+2024-10-13,Baguette,High Street,Charlie,6,3.07,18.42,Credit Card
+2024-11-29,Sourdough,Downtown,Charlie,3,3.85,11.55,Cash
+2024-10-09,Whole Wheat,Uptown,Eli,7,2.08,14.56,Credit Card
+2025-08-05,Multigrain,Mall Kiosk,Bob,10,3.59,35.9,Credit Card
+2025-08-03,Sourdough,Downtown,George,6,1.06,6.36,Mobile Payment
+2025-07-23,Rye Bread,High Street,George,1,4.34,4.34,Debit Card
+2025-07-19,White Bread,Central Market,George,1,4.43,4.43,Mobile Payment
+2025-01-07,Rye Bread,Uptown,Alice,5,4.75,23.75,Cash
+2025-05-17,Multigrain,High Street,Alice,3,2.26,6.78,Mobile Payment
+2024-12-24,Rye Bread,Riverside,Charlie,4,4.55,18.2,Credit Card
+2024-10-19,White Bread,Central Market,Bob,1,1.63,1.63,Credit Card
+2025-03-27,White Bread,Suburban,George,7,2.47,17.29,Cash
+2025-01-12,Baguette,High Street,Alice,8,3.42,27.36,Credit Card
+2024-10-03,Multigrain,Suburban,Charlie,1,3.8,3.8,Cash
+2024-09-15,Multigrain,High Street,George,2,4.16,8.32,Credit Card
+2024-12-07,Baguette,Riverside,Alice,6,4.33,25.98,Debit Card
+2024-12-05,Multigrain,Riverside,Charlie,6,4.43,26.58,Cash
+2024-10-16,Whole Wheat,High Street,George,3,3.61,10.83,Cash
+2025-04-21,Sourdough,Downtown,Bob,9,2.25,20.25,Cash
+2025-05-05,Rye Bread,High Street,George,7,1.69,11.83,Cash
+2024-09-25,Baguette,Suburban,Charlie,6,4.18,25.08,Debit Card
+2024-11-30,Sourdough,Riverside,Alice,9,2.17,19.53,Mobile Payment
+2024-08-29,Multigrain,Uptown,Fiona,5,1.18,5.9,Mobile Payment
+2025-02-01,Sourdough,Central Market,Alice,8,2.1,16.8,Mobile Payment
+2024-10-16,Ciabatta,Suburban,Charlie,3,1.4,4.2,Debit Card
+2024-08-13,Ciabatta,High Street,Eli,3,2.28,6.84,Debit Card
+2025-03-20,Sourdough,Uptown,Eli,5,4.43,22.15,Debit Card
+2025-01-26,Sourdough,Mall Kiosk,Eli,7,4.17,29.19,Credit Card
+2024-11-14,Baguette,Downtown,George,5,2.92,14.6,Debit Card
+2025-03-07,Rye Bread,Downtown,Charlie,4,3.1,12.4,Debit Card
+2025-05-15,Rye Bread,Uptown,Bob,1,4.04,4.04,Cash
+2025-06-20,White Bread,High Street,Alice,3,4.76,14.28,Cash
+2025-08-07,Whole Wheat,Riverside,Eli,5,3.84,19.2,Mobile Payment
+2025-07-31,White Bread,Uptown,Charlie,1,3.87,3.87,Mobile Payment
+2024-12-19,Sourdough,Riverside,Charlie,6,4.33,25.98,Cash
+2024-08-21,White Bread,Riverside,Diana,5,3.53,17.65,Mobile Payment
+2025-02-15,Multigrain,Uptown,Alice,1,1.97,1.97,Credit Card
+2025-01-28,Whole Wheat,Downtown,Alice,4,3.97,15.88,Debit Card
+2025-04-25,Baguette,Suburban,Diana,8,3.75,30.0,Credit Card
+2024-09-10,Rye Bread,Suburban,Diana,7,2.96,20.72,Mobile Payment
+2024-08-14,Whole Wheat,High Street,Bob,6,4.49,26.94,Credit Card
+2024-08-09,White Bread,Downtown,Diana,5,3.28,16.4,Cash
+2024-09-22,Baguette,Central Market,Alice,2,4.19,8.38,Debit Card
+2024-08-16,Sourdough,Downtown,Alice,6,4.55,27.3,Debit Card
+2024-10-01,Rye Bread,Mall Kiosk,George,1,3.65,3.65,Mobile Payment
+2025-05-17,Whole Wheat,Central Market,Bob,8,2.52,20.16,Mobile Payment
+2024-10-25,Rye Bread,Downtown,Alice,3,3.49,10.47,Credit Card
+2025-06-23,Ciabatta,Suburban,George,1,3.2,3.2,Mobile Payment
+2024-09-05,Rye Bread,Mall Kiosk,Diana,10,2.65,26.5,Mobile Payment
+2025-01-31,Baguette,High Street,Bob,9,3.64,32.76,Mobile Payment
+2024-11-09,Sourdough,Mall Kiosk,Fiona,6,4.36,26.16,Mobile Payment
+2024-12-24,Ciabatta,Downtown,George,4,3.94,15.76,Mobile Payment
+2025-03-04,Sourdough,High Street,Diana,9,3.13,28.17,Credit Card
+2024-12-03,Sourdough,High Street,Charlie,10,2.75,27.5,Credit Card
+2024-09-29,Rye Bread,Uptown,George,9,4.52,40.68,Mobile Payment
+2024-11-22,Rye Bread,Mall Kiosk,Fiona,3,4.79,14.37,Debit Card
+2025-05-24,Multigrain,High Street,Eli,10,4.25,42.5,Mobile Payment
+2024-11-30,Whole Wheat,Downtown,Diana,4,4.5,18.0,Mobile Payment
+2025-01-30,Multigrain,Uptown,Charlie,1,3.05,3.05,Mobile Payment
+2025-06-12,Ciabatta,Downtown,Charlie,5,1.41,7.05,Cash
+2025-06-08,Baguette,Downtown,Diana,6,4.57,27.42,Cash
+2025-04-20,Multigrain,Central Market,Bob,10,1.61,16.1,Mobile Payment
+2025-06-15,Ciabatta,Suburban,Bob,8,3.12,24.96,Debit Card
+2025-04-04,White Bread,Mall Kiosk,Alice,2,4.49,8.98,Debit Card
+2024-08-29,Rye Bread,Mall Kiosk,Charlie,6,1.97,11.82,Credit Card
+2025-06-30,Multigrain,Suburban,Charlie,7,1.55,10.85,Cash
+2024-12-02,Ciabatta,Uptown,Fiona,5,2.86,14.3,Mobile Payment
+2024-09-04,Sourdough,Riverside,Charlie,7,2.44,17.08,Cash
+2025-07-06,Multigrain,Mall Kiosk,George,2,1.28,2.56,Mobile Payment
+2024-11-15,Sourdough,Central Market,Diana,3,2.35,7.05,Debit Card
+2024-09-07,Whole Wheat,Riverside,Charlie,7,3.01,21.07,Cash
+2025-05-25,Rye Bread,Central Market,Fiona,9,3.87,34.83,Mobile Payment
+2025-06-09,Ciabatta,Riverside,Eli,8,2.85,22.8,Debit Card
+2024-10-10,Rye Bread,Central Market,Diana,1,3.12,3.12,Debit Card
+2025-06-07,Baguette,Uptown,George,7,3.66,25.62,Mobile Payment
+2025-01-08,Rye Bread,Riverside,Fiona,3,4.26,12.78,Cash
+2024-12-19,Whole Wheat,Riverside,Fiona,7,2.09,14.63,Debit Card
+2025-01-17,Rye Bread,Uptown,Charlie,5,2.6,13.0,Mobile Payment
+2025-01-15,Ciabatta,Uptown,Alice,3,2.99,8.97,Debit Card
+2025-02-16,Multigrain,Downtown,Eli,2,1.01,2.02,Credit Card
+2025-01-19,White Bread,Central Market,Alice,6,1.06,6.36,Cash
+2025-01-17,Sourdough,High Street,Charlie,2,1.61,3.22,Credit Card
+2025-08-02,Baguette,Uptown,Alice,8,2.6,20.8,Credit Card
+2024-11-13,Sourdough,High Street,Fiona,2,1.38,2.76,Credit Card
+2025-07-23,Sourdough,Central Market,Charlie,10,3.63,36.3,Debit Card
+2025-06-03,Baguette,High Street,Alice,1,1.03,1.03,Mobile Payment
+2025-05-15,Rye Bread,Riverside,Diana,7,2.74,19.18,Debit Card
+2025-03-20,Multigrain,Downtown,George,8,1.63,13.04,Mobile Payment
+2025-03-12,Multigrain,Downtown,Bob,8,1.28,10.24,Credit Card
+2025-01-24,Whole Wheat,High Street,George,7,4.45,31.15,Credit Card
+2025-08-03,Whole Wheat,High Street,George,7,3.17,22.19,Cash
+2024-09-16,Sourdough,Suburban,Charlie,10,1.29,12.9,Debit Card
+2025-06-30,Rye Bread,Mall Kiosk,Diana,8,4.88,39.04,Mobile Payment
+2024-08-08,Rye Bread,Downtown,Bob,6,3.55,21.3,Mobile Payment
+2025-08-07,Sourdough,Mall Kiosk,Eli,2,3.91,7.82,Mobile Payment
+2024-12-24,Rye Bread,Mall Kiosk,Charlie,6,3.42,20.52,Debit Card
+2025-07-26,White Bread,High Street,Diana,10,2.66,26.6,Debit Card
+2024-11-20,Ciabatta,Uptown,Charlie,9,1.47,13.23,Cash
+2024-10-01,White Bread,Downtown,Bob,4,1.17,4.68,Credit Card
+2025-02-05,Rye Bread,Central Market,Alice,5,3.55,17.75,Credit Card
+2024-08-26,Multigrain,Uptown,George,3,3.71,11.13,Mobile Payment
+2024-10-24,Baguette,Riverside,Diana,10,3.82,38.2,Cash
+2025-07-22,Sourdough,Mall Kiosk,Alice,2,2.37,4.74,Mobile Payment
+2024-09-25,Sourdough,High Street,George,6,2.33,13.98,Credit Card
+2025-04-01,White Bread,Riverside,Bob,6,3.94,23.64,Cash
+2024-12-07,White Bread,Downtown,Diana,10,3.14,31.4,Mobile Payment
+2025-07-29,Whole Wheat,Uptown,Diana,4,1.87,7.48,Cash
+2025-06-16,Sourdough,Riverside,Bob,2,3.38,6.76,Debit Card
+2025-04-01,White Bread,Suburban,Eli,2,2.32,4.64,Credit Card
+2024-12-14,Sourdough,Downtown,Charlie,8,3.65,29.2,Debit Card
+2024-10-27,Multigrain,Uptown,Diana,4,3.14,12.56,Credit Card
+2025-05-29,Multigrain,Mall Kiosk,George,6,3.09,18.54,Mobile Payment
+2024-11-13,Sourdough,Downtown,Eli,5,1.68,8.4,Mobile Payment
+2024-11-10,Rye Bread,Suburban,Eli,9,1.12,10.08,Debit Card
+2024-10-31,Rye Bread,High Street,Alice,2,1.05,2.1,Debit Card
+2024-10-31,Sourdough,Downtown,George,2,4.49,8.98,Cash
+2025-06-28,White Bread,Central Market,Diana,2,1.94,3.88,Credit Card
+2024-09-18,Whole Wheat,Suburban,Bob,3,3.34,10.02,Debit Card
+2025-05-25,Sourdough,Riverside,Diana,1,1.63,1.63,Credit Card
+2025-08-05,Multigrain,Central Market,Eli,7,2.82,19.74,Credit Card
+2025-05-21,White Bread,Mall Kiosk,Charlie,7,3.39,23.73,Mobile Payment
+2024-11-14,Whole Wheat,Riverside,Fiona,6,4.61,27.66,Credit Card
+2024-10-14,Multigrain,Mall Kiosk,Charlie,5,3.78,18.9,Credit Card
+2024-11-05,Ciabatta,Mall Kiosk,Alice,7,2.63,18.41,Credit Card
+2025-07-09,White Bread,Mall Kiosk,Eli,8,1.59,12.72,Mobile Payment
+2025-01-20,Multigrain,Central Market,Bob,3,5.0,15.0,Cash
+2025-04-17,Baguette,Mall Kiosk,Eli,3,3.98,11.94,Debit Card
+2024-09-26,Whole Wheat,High Street,Charlie,5,4.28,21.4,Mobile Payment
+2024-10-04,Whole Wheat,Uptown,Diana,3,2.08,6.24,Debit Card
+2025-03-01,Multigrain,Uptown,Charlie,7,1.36,9.52,Mobile Payment
+2025-05-19,White Bread,Suburban,Charlie,9,2.53,22.77,Cash
+2025-07-17,Sourdough,Central Market,Diana,2,2.59,5.18,Mobile Payment
+2025-04-10,Sourdough,Downtown,Eli,8,3.83,30.64,Mobile Payment
+2024-12-19,Ciabatta,Riverside,Eli,9,2.38,21.42,Credit Card
+2024-10-13,White Bread,Suburban,George,10,2.27,22.7,Mobile Payment
+2025-07-19,Multigrain,High Street,Eli,7,2.71,18.97,Mobile Payment
+2024-08-19,Sourdough,Riverside,Eli,7,4.61,32.27,Debit Card
+2025-03-02,Whole Wheat,Downtown,Alice,2,4.06,8.12,Debit Card
+2025-01-07,White Bread,Downtown,Bob,9,1.85,16.65,Credit Card
+2025-07-18,Whole Wheat,Central Market,George,1,2.53,2.53,Cash
+2024-08-30,White Bread,Mall Kiosk,Bob,8,2.1,16.8,Debit Card
+2024-11-20,Multigrain,High Street,Diana,5,1.58,7.9,Cash
+2024-12-22,Multigrain,Mall Kiosk,Alice,1,3.88,3.88,Debit Card
+2025-04-19,Multigrain,Downtown,Eli,2,2.47,4.94,Cash
+2025-04-02,Baguette,Riverside,George,3,4.14,12.42,Debit Card
+2025-03-27,Multigrain,High Street,Alice,3,4.11,12.33,Credit Card
+2025-07-08,Multigrain,Suburban,Eli,1,3.95,3.95,Credit Card
+2025-05-06,Sourdough,Suburban,Charlie,10,4.58,45.8,Credit Card
+2025-07-29,Ciabatta,Suburban,Bob,2,3.9,7.8,Debit Card
+2025-02-10,Ciabatta,Uptown,Alice,2,4.04,8.08,Credit Card
+2025-03-23,Rye Bread,Mall Kiosk,Charlie,10,4.81,48.1,Cash
+2025-01-28,Rye Bread,Uptown,Diana,8,2.27,18.16,Debit Card
+2025-06-10,Multigrain,Mall Kiosk,Bob,8,1.28,10.24,Cash
+2024-11-23,White Bread,Downtown,Eli,5,2.42,12.1,Credit Card
+2024-09-03,Rye Bread,Riverside,Alice,3,2.32,6.96,Mobile Payment
+2024-11-21,Multigrain,Downtown,Alice,8,3.9,31.2,Mobile Payment
+2025-06-25,Rye Bread,Central Market,Diana,1,2.65,2.65,Debit Card
+2024-12-09,Ciabatta,Central Market,Bob,9,3.37,30.33,Debit Card
+2024-12-21,Ciabatta,Suburban,Eli,1,4.08,4.08,Debit Card
+2024-11-06,Rye Bread,Central Market,George,1,4.34,4.34,Debit Card
+2024-11-18,Sourdough,Downtown,Bob,9,2.34,21.06,Credit Card
+2024-11-28,White Bread,Uptown,George,8,4.76,38.08,Debit Card
+2025-01-27,Rye Bread,Uptown,Eli,7,1.41,9.87,Cash
+2025-02-10,Multigrain,Uptown,Alice,3,4.21,12.63,Credit Card
+2024-12-10,Sourdough,Riverside,Eli,1,2.31,2.31,Credit Card
+2025-05-20,Rye Bread,Uptown,Fiona,3,4.81,14.43,Mobile Payment
+2025-04-10,Baguette,Central Market,Charlie,3,3.72,11.16,Credit Card
+2025-01-02,Multigrain,Downtown,Bob,8,2.86,22.88,Debit Card
+2024-11-30,Ciabatta,Downtown,Alice,9,4.57,41.13,Credit Card
+2025-05-30,Sourdough,Uptown,Charlie,7,3.12,21.84,Cash
+2025-04-23,Multigrain,Riverside,George,6,4.43,26.58,Debit Card
+2024-12-05,Whole Wheat,Central Market,George,5,4.02,20.1,Cash
+2025-05-20,Multigrain,Suburban,Alice,5,4.34,21.7,Cash
+2025-01-17,White Bread,Mall Kiosk,Charlie,5,1.97,9.85,Debit Card
+2025-04-13,Whole Wheat,Riverside,Eli,4,3.22,12.88,Mobile Payment
+2025-03-01,Sourdough,Central Market,Bob,6,4.44,26.64,Credit Card
+2025-05-15,Multigrain,High Street,Charlie,3,4.53,13.59,Credit Card
+2025-03-03,Whole Wheat,Uptown,Charlie,1,1.08,1.08,Mobile Payment
+2025-07-30,Ciabatta,Mall Kiosk,Eli,5,2.94,14.7,Mobile Payment
+2024-09-05,Whole Wheat,Downtown,George,9,1.98,17.82,Credit Card
+2024-12-18,Whole Wheat,Downtown,Eli,2,1.14,2.28,Debit Card
+2024-12-31,Multigrain,Downtown,Charlie,1,1.14,1.14,Mobile Payment
+2024-09-07,Multigrain,Uptown,Alice,1,2.53,2.53,Credit Card
+2024-10-17,Whole Wheat,Suburban,Bob,10,2.42,24.2,Mobile Payment
+2024-08-10,Whole Wheat,Central Market,Eli,2,3.21,6.42,Mobile Payment
+2025-02-23,Multigrain,Central Market,Bob,5,2.43,12.15,Mobile Payment
+2024-09-19,Sourdough,Uptown,Alice,8,3.24,25.92,Cash
+2024-10-08,Baguette,Uptown,Eli,5,1.27,6.35,Cash
+2025-05-25,Rye Bread,Downtown,Fiona,4,3.39,13.56,Mobile Payment
+2025-05-02,Baguette,Riverside,Fiona,10,1.33,13.3,Mobile Payment
+2025-07-31,Multigrain,Uptown,George,5,3.3,16.5,Debit Card
+2024-08-29,Ciabatta,Suburban,Bob,4,4.24,16.96,Credit Card
+2025-07-08,White Bread,Mall Kiosk,Eli,6,2.28,13.68,Cash
+2025-01-04,Rye Bread,Central Market,Eli,5,4.18,20.9,Mobile Payment
+2025-03-13,White Bread,Mall Kiosk,Diana,10,1.79,17.9,Cash
+2025-07-31,Ciabatta,Downtown,Bob,9,4.75,42.75,Mobile Payment
+2024-11-02,White Bread,Suburban,Charlie,4,4.52,18.08,Mobile Payment
+2025-07-04,Multigrain,Riverside,George,2,4.76,9.52,Credit Card
+2025-07-23,Baguette,Downtown,George,9,3.4,30.6,Debit Card
+2024-11-01,Ciabatta,Mall Kiosk,Fiona,10,3.38,33.8,Mobile Payment
+2025-04-18,Sourdough,Suburban,Diana,7,4.37,30.59,Cash
+2025-02-08,Baguette,Uptown,Bob,5,2.22,11.1,Credit Card
+2025-06-26,Multigrain,Riverside,Diana,5,4.96,24.8,Mobile Payment
+2025-03-29,Sourdough,High Street,Eli,5,1.54,7.7,Debit Card
+2025-05-04,Whole Wheat,Downtown,Bob,5,4.83,24.15,Debit Card
+2025-06-15,Multigrain,High Street,Alice,6,4.3,25.8,Debit Card
+2024-09-15,Whole Wheat,Suburban,Alice,4,4.59,18.36,Debit Card
+2024-12-09,Ciabatta,Downtown,Diana,4,5.0,20.0,Mobile Payment
+2024-09-25,Ciabatta,Uptown,Bob,4,4.17,16.68,Cash
+2025-04-07,Sourdough,Mall Kiosk,Bob,7,2.98,20.86,Mobile Payment
+2025-04-25,White Bread,Uptown,Alice,1,4.81,4.81,Credit Card
+2024-11-22,Sourdough,Uptown,Diana,7,4.31,30.17,Credit Card
+2025-04-14,Whole Wheat,Riverside,Eli,3,4.41,13.23,Mobile Payment
+2024-09-28,Ciabatta,High Street,Bob,8,2.17,17.36,Debit Card
+2025-03-11,Sourdough,Suburban,Eli,6,3.39,20.34,Mobile Payment
+2025-02-08,Ciabatta,Central Market,Eli,7,3.29,23.03,Credit Card
+2024-12-06,Multigrain,Downtown,Charlie,9,3.98,35.82,Credit Card
+2024-12-03,Sourdough,Riverside,Charlie,9,1.0,9.0,Cash
+2025-04-21,Whole Wheat,Suburban,Fiona,8,2.21,17.68,Debit Card
+2025-05-13,Rye Bread,Downtown,Diana,1,2.5,2.5,Debit Card
+2025-01-11,Rye Bread,Downtown,Alice,7,1.55,10.85,Cash
+2025-04-25,Ciabatta,Mall Kiosk,Eli,1,2.05,2.05,Debit Card
+2025-03-09,Rye Bread,Downtown,Diana,8,4.89,39.12,Debit Card
+2025-07-27,White Bread,Uptown,Alice,8,2.57,20.56,Debit Card
+2024-10-25,Baguette,Central Market,Diana,2,2.41,4.82,Cash
+2025-06-07,Whole Wheat,Suburban,George,1,3.99,3.99,Debit Card
+2025-03-18,White Bread,Riverside,Charlie,3,1.98,5.94,Credit Card
+2025-04-14,Ciabatta,Riverside,Eli,1,3.69,3.69,Credit Card
+2025-02-06,Baguette,Uptown,Charlie,5,1.91,9.55,Cash
+2024-10-23,Baguette,Riverside,Bob,9,4.2,37.8,Credit Card
+2024-09-25,White Bread,Central Market,Fiona,5,2.09,10.45,Debit Card
+2025-08-07,Multigrain,Suburban,Eli,1,3.2,3.2,Credit Card
+2024-11-09,Rye Bread,Downtown,Alice,3,4.18,12.54,Debit Card
+2024-12-02,White Bread,Riverside,Alice,10,4.13,41.3,Debit Card
+2025-02-10,Rye Bread,Uptown,Bob,5,3.57,17.85,Cash
+2025-05-31,Ciabatta,Uptown,Bob,3,3.76,11.28,Debit Card
+2024-11-22,Rye Bread,Central Market,Charlie,8,4.19,33.52,Credit Card
+2025-02-04,Baguette,High Street,Charlie,5,4.74,23.7,Debit Card
+2025-06-24,Sourdough,Mall Kiosk,Diana,3,4.13,12.39,Cash
+2024-12-31,White Bread,Downtown,Bob,2,3.35,6.7,Credit Card
+2025-06-10,Sourdough,Uptown,Bob,6,3.89,23.34,Debit Card
+2025-03-21,Multigrain,Riverside,Eli,8,1.02,8.16,Credit Card
+2025-04-08,Rye Bread,Suburban,George,2,2.94,5.88,Cash
+2025-06-23,Whole Wheat,Central Market,Charlie,2,2.54,5.08,Mobile Payment
+2025-07-27,White Bread,Riverside,Eli,9,1.71,15.39,Debit Card
+2024-12-29,Multigrain,Mall Kiosk,Diana,1,2.78,2.78,Debit Card
+2024-08-29,White Bread,Uptown,George,10,3.94,39.4,Debit Card
+2025-03-16,Ciabatta,Suburban,Fiona,7,2.87,20.09,Credit Card
+2025-02-11,Ciabatta,Central Market,Fiona,4,1.39,5.56,Cash
+2025-03-06,Baguette,Central Market,Fiona,1,2.64,2.64,Debit Card
+2025-06-04,White Bread,High Street,Diana,3,4.95,14.85,Debit Card
+2024-08-28,Ciabatta,High Street,Charlie,2,3.51,7.02,Cash
+2025-08-01,White Bread,Riverside,Bob,1,1.56,1.56,Cash
+2024-09-03,Ciabatta,High Street,Eli,3,4.57,13.71,Mobile Payment
+2025-04-18,Sourdough,High Street,Charlie,2,3.62,7.24,Credit Card
+2025-02-09,Ciabatta,Uptown,Eli,4,2.24,8.96,Cash
+2025-03-08,Rye Bread,High Street,Eli,10,2.67,26.7,Debit Card
+2024-10-05,Ciabatta,Uptown,George,5,1.07,5.35,Credit Card
+2025-02-10,Whole Wheat,Mall Kiosk,Bob,6,2.44,14.64,Mobile Payment
+2024-11-18,Ciabatta,Riverside,Alice,7,4.39,30.73,Debit Card
+2025-06-04,White Bread,Uptown,Bob,1,1.88,1.88,Mobile Payment
+2025-01-18,Rye Bread,Riverside,Fiona,7,3.6,25.2,Credit Card
+2024-08-19,Baguette,High Street,Diana,4,4.59,18.36,Cash
+2025-05-05,White Bread,Uptown,Bob,4,1.74,6.96,Mobile Payment
+2025-04-18,Multigrain,Central Market,Alice,9,4.12,37.08,Credit Card
+2024-11-04,White Bread,Uptown,Charlie,10,4.92,49.2,Cash
+2024-10-29,Sourdough,Riverside,Diana,8,1.1,8.8,Debit Card
+2024-11-07,Baguette,Downtown,George,2,1.54,3.08,Mobile Payment
+2025-02-15,Multigrain,Riverside,George,9,1.32,11.88,Credit Card
+2025-06-16,Ciabatta,Riverside,Diana,8,4.11,32.88,Cash
+2025-04-13,Baguette,Riverside,Bob,6,4.58,27.48,Debit Card
+2024-12-23,Rye Bread,Central Market,Charlie,2,3.29,6.58,Mobile Payment
+2025-06-20,Whole Wheat,Downtown,Diana,8,2.43,19.44,Mobile Payment
+2025-01-16,White Bread,Riverside,Eli,1,4.78,4.78,Credit Card
+2024-12-24,Multigrain,Mall Kiosk,Charlie,10,3.05,30.5,Credit Card
+2025-02-11,Whole Wheat,Suburban,Fiona,6,1.91,11.46,Mobile Payment
+2024-10-24,Sourdough,Uptown,Fiona,2,3.41,6.82,Cash
+2025-04-11,Baguette,Riverside,George,3,3.46,10.38,Credit Card
+2025-02-16,Whole Wheat,Uptown,Charlie,2,4.74,9.48,Cash
+2025-07-09,Multigrain,Riverside,Fiona,6,4.97,29.82,Mobile Payment
+2025-03-05,White Bread,High Street,Eli,9,3.82,34.38,Credit Card
+2024-11-15,Rye Bread,Riverside,Eli,7,4.11,28.77,Debit Card
+2024-10-03,Baguette,High Street,Diana,2,3.89,7.78,Debit Card
+2025-03-19,Whole Wheat,Downtown,Eli,5,1.84,9.2,Debit Card
+2024-10-26,Sourdough,Mall Kiosk,Diana,2,3.95,7.9,Cash
+2024-10-30,Rye Bread,Uptown,Bob,6,1.46,8.76,Credit Card
+2024-10-07,Sourdough,Uptown,Bob,10,4.97,49.7,Credit Card
+2025-03-05,Rye Bread,Riverside,Alice,10,3.67,36.7,Mobile Payment
+2024-10-16,Multigrain,Riverside,Diana,6,4.35,26.1,Mobile Payment
+2025-01-21,Ciabatta,Suburban,Diana,1,3.15,3.15,Credit Card
+2025-03-26,Multigrain,Suburban,Eli,10,2.72,27.2,Credit Card
+2025-01-31,Rye Bread,Suburban,Alice,3,2.23,6.69,Debit Card
+2024-09-07,Sourdough,Uptown,George,6,3.7,22.2,Mobile Payment
+2025-02-11,Multigrain,Uptown,Alice,7,4.81,33.67,Cash
+2025-03-05,Multigrain,Suburban,Alice,1,1.49,1.49,Cash
+2025-04-10,Whole Wheat,Central Market,Bob,10,3.38,33.8,Mobile Payment
+2024-12-22,Multigrain,Downtown,Charlie,1,4.94,4.94,Cash
+2024-11-17,Rye Bread,Riverside,Bob,8,4.35,34.8,Debit Card
+2024-12-27,Sourdough,Mall Kiosk,George,9,2.6,23.4,Mobile Payment
+2025-01-07,Baguette,Uptown,Alice,8,1.92,15.36,Credit Card
+2024-10-07,Ciabatta,High Street,Alice,7,4.02,28.14,Cash
+2025-06-30,Ciabatta,Downtown,Alice,3,3.72,11.16,Cash
+2024-09-14,Ciabatta,Uptown,Alice,8,3.99,31.92,Cash
+2025-06-22,Sourdough,Downtown,George,8,4.7,37.6,Credit Card
+2024-11-03,Ciabatta,Uptown,Diana,10,3.14,31.4,Mobile Payment
+2025-05-15,Baguette,High Street,Alice,5,2.05,10.25,Cash
+2024-09-27,Multigrain,Suburban,Diana,9,1.02,9.18,Debit Card
+2025-07-28,White Bread,Central Market,Alice,6,3.4,20.4,Debit Card
+2025-06-18,Rye Bread,Central Market,Charlie,1,3.36,3.36,Mobile Payment
+2025-06-09,Baguette,Downtown,Alice,5,3.87,19.35,Mobile Payment
+2024-10-12,Whole Wheat,Mall Kiosk,George,9,4.95,44.55,Mobile Payment
+2024-12-26,White Bread,Suburban,Diana,8,3.33,26.64,Cash
+2024-08-26,White Bread,Mall Kiosk,Eli,7,1.97,13.79,Mobile Payment
+2025-02-22,Whole Wheat,Uptown,Diana,5,2.0,10.0,Cash
+2024-10-08,Whole Wheat,Riverside,Fiona,7,4.89,34.23,Cash
+2025-04-05,Whole Wheat,Mall Kiosk,Charlie,5,3.48,17.4,Cash
+2024-09-08,Whole Wheat,Downtown,George,8,3.35,26.8,Mobile Payment
+2025-04-26,Rye Bread,Central Market,Alice,1,3.03,3.03,Debit Card
+2025-03-11,Whole Wheat,Mall Kiosk,Charlie,8,1.09,8.72,Credit Card
+2025-07-07,Whole Wheat,Suburban,Diana,3,4.58,13.74,Credit Card
+2024-09-26,White Bread,Central Market,Fiona,7,2.47,17.29,Debit Card
+2024-10-05,Whole Wheat,Riverside,Eli,8,2.01,16.08,Debit Card
+2025-06-02,Rye Bread,Uptown,George,5,1.6,8.0,Debit Card
+2025-03-27,Rye Bread,Uptown,Bob,6,1.38,8.28,Cash
+2024-11-16,Baguette,Mall Kiosk,Alice,2,1.36,2.72,Mobile Payment
+2025-02-18,Rye Bread,Riverside,Diana,4,2.17,8.68,Credit Card
+2025-02-27,Sourdough,Downtown,Eli,8,3.31,26.48,Mobile Payment
+2024-12-10,Whole Wheat,Central Market,Fiona,3,2.33,6.99,Credit Card
+2024-08-08,Ciabatta,Riverside,Eli,3,3.0,9.0,Cash
+2025-08-06,Multigrain,Central Market,Diana,2,3.22,6.44,Mobile Payment
+2025-04-17,Baguette,Downtown,Eli,5,1.22,6.1,Debit Card
+2025-03-14,Ciabatta,Mall Kiosk,Fiona,9,1.15,10.35,Credit Card
+2024-12-08,Ciabatta,Central Market,Eli,6,2.78,16.68,Credit Card
+2024-08-18,Multigrain,High Street,George,2,4.05,8.1,Cash
+2025-04-30,White Bread,Mall Kiosk,Fiona,4,4.21,16.84,Cash
+2024-12-11,Rye Bread,Central Market,George,6,1.89,11.34,Mobile Payment
+2024-12-22,Rye Bread,High Street,Alice,10,2.51,25.1,Debit Card
+2025-06-01,Rye Bread,Mall Kiosk,Alice,4,3.88,15.52,Debit Card
+2024-11-17,Rye Bread,Central Market,Diana,2,2.03,4.06,Mobile Payment
+2025-05-14,Baguette,Riverside,Diana,9,4.85,43.65,Cash
+2024-08-13,Baguette,High Street,Diana,4,2.38,9.52,Credit Card
+2025-04-06,Whole Wheat,Suburban,George,8,1.79,14.32,Credit Card
+2024-10-19,Rye Bread,Downtown,Bob,10,4.4,44.0,Credit Card
+2025-07-14,Multigrain,Downtown,George,5,3.19,15.95,Mobile Payment
+2024-08-10,White Bread,Central Market,Fiona,7,1.22,8.54,Credit Card
+2025-08-07,Whole Wheat,Downtown,Charlie,4,1.68,6.72,Cash
+2025-03-18,White Bread,High Street,Bob,8,3.93,31.44,Credit Card
+2024-08-31,Ciabatta,Central Market,Fiona,4,3.91,15.64,Cash
+2025-01-07,Sourdough,Uptown,Eli,6,4.88,29.28,Mobile Payment
+2025-04-19,Ciabatta,Uptown,Diana,1,4.56,4.56,Credit Card
+2025-06-11,Multigrain,Uptown,George,5,3.03,15.15,Cash
+2025-04-14,Baguette,Mall Kiosk,Fiona,6,4.36,26.16,Credit Card
+2025-03-18,Baguette,Uptown,Alice,8,1.9,15.2,Debit Card
+2024-09-05,Baguette,High Street,Diana,9,4.33,38.97,Credit Card
+2024-10-10,Sourdough,Central Market,Alice,5,4.95,24.75,Credit Card
+2024-08-22,Baguette,Central Market,Diana,10,2.38,23.8,Cash
+2024-11-17,Rye Bread,Riverside,Fiona,7,2.62,18.34,Cash
+2024-11-12,Sourdough,Suburban,Alice,3,2.72,8.16,Debit Card
+2024-09-21,White Bread,Uptown,Fiona,10,1.57,15.7,Cash
+2025-02-11,Baguette,High Street,Charlie,7,3.91,27.37,Credit Card
+2025-06-19,Rye Bread,Suburban,George,8,3.03,24.24,Debit Card
+2025-07-24,Sourdough,Central Market,Alice,8,2.96,23.68,Cash
+2024-09-08,Whole Wheat,Riverside,Fiona,5,2.44,12.2,Mobile Payment
+2025-07-03,Sourdough,Riverside,Charlie,6,2.88,17.28,Debit Card
+2024-09-27,White Bread,Downtown,Alice,7,3.94,27.58,Debit Card
+2024-12-04,Baguette,Riverside,George,9,3.66,32.94,Debit Card
+2024-12-08,Whole Wheat,Mall Kiosk,Fiona,9,4.71,42.39,Debit Card
+2025-03-10,Rye Bread,Riverside,Diana,6,3.17,19.02,Cash
+2025-07-18,Whole Wheat,Central Market,Diana,2,3.7,7.4,Mobile Payment
+2025-03-30,Multigrain,Uptown,Eli,5,1.1,5.5,Cash
+2024-08-28,Sourdough,Downtown,Bob,9,4.47,40.23,Debit Card
+2025-07-07,Whole Wheat,Uptown,Charlie,8,4.96,39.68,Credit Card
+2024-09-24,Baguette,Riverside,Eli,3,1.01,3.03,Mobile Payment
+2025-05-03,Sourdough,Uptown,Charlie,9,1.61,14.49,Debit Card
+2024-10-18,Sourdough,Suburban,Diana,1,3.44,3.44,Credit Card
+2025-06-23,Whole Wheat,Riverside,Eli,4,3.32,13.28,Mobile Payment
+2025-02-13,White Bread,Mall Kiosk,George,10,3.25,32.5,Credit Card
+2024-09-12,Rye Bread,Riverside,George,10,3.69,36.9,Credit Card
+2025-05-10,Sourdough,Suburban,Charlie,6,1.59,9.54,Debit Card
+2025-01-31,White Bread,Mall Kiosk,Diana,9,2.36,21.24,Cash
+2024-11-07,Whole Wheat,Uptown,Eli,4,2.4,9.6,Debit Card
+2025-03-12,Rye Bread,Uptown,Diana,7,1.38,9.66,Debit Card
+2024-11-18,Multigrain,High Street,Eli,9,3.4,30.6,Debit Card
+2025-04-28,Rye Bread,Mall Kiosk,George,6,2.79,16.74,Cash
+2025-08-08,Rye Bread,Central Market,Eli,5,2.62,13.1,Credit Card
+2024-09-03,Baguette,Suburban,Charlie,5,1.06,5.3,Credit Card
+2025-01-05,Multigrain,Central Market,Charlie,2,2.98,5.96,Credit Card
+2024-12-22,Whole Wheat,Suburban,George,8,4.4,35.2,Debit Card
+2024-12-23,White Bread,Uptown,Alice,7,4.7,32.9,Debit Card
+2025-05-30,White Bread,High Street,Eli,1,4.13,4.13,Debit Card
+2024-10-26,Rye Bread,Central Market,Alice,2,4.93,9.86,Cash
+2024-11-14,Sourdough,Central Market,Bob,6,1.06,6.36,Mobile Payment
+2025-02-16,Rye Bread,Uptown,George,7,4.21,29.47,Mobile Payment
+2025-04-07,Multigrain,Suburban,Fiona,3,1.66,4.98,Credit Card
+2025-05-10,Sourdough,High Street,Alice,5,1.69,8.45,Cash
+2025-05-09,White Bread,High Street,Bob,5,1.09,5.45,Debit Card
+2025-03-30,Ciabatta,Central Market,Bob,10,2.06,20.6,Credit Card
+2025-07-16,Sourdough,Riverside,Fiona,4,2.28,9.12,Mobile Payment
+2025-02-04,Whole Wheat,Suburban,Charlie,3,2.85,8.55,Mobile Payment
+2025-04-13,Multigrain,Downtown,Alice,10,1.07,10.7,Credit Card
+2025-07-12,Baguette,High Street,Diana,5,2.63,13.15,Mobile Payment
+2024-09-25,Sourdough,Uptown,Charlie,8,2.49,19.92,Cash
+2025-01-20,Rye Bread,High Street,Charlie,2,1.86,3.72,Credit Card
+2024-11-29,White Bread,Downtown,George,1,2.58,2.58,Credit Card
+2025-04-23,Sourdough,Suburban,Eli,1,2.57,2.57,Mobile Payment
+2024-08-15,Rye Bread,Suburban,Eli,3,3.67,11.01,Cash
+2025-04-28,Baguette,Mall Kiosk,Eli,2,4.59,9.18,Debit Card
+2024-12-31,Rye Bread,High Street,Charlie,9,3.0,27.0,Credit Card
+2025-06-01,White Bread,Suburban,Alice,3,2.23,6.69,Mobile Payment
+2024-09-27,Sourdough,Riverside,Bob,6,1.16,6.96,Credit Card
+2024-10-12,Rye Bread,Downtown,Bob,7,1.68,11.76,Debit Card
+2025-03-06,Whole Wheat,Central Market,Charlie,1,4.64,4.64,Credit Card
+2025-01-17,Baguette,Mall Kiosk,Charlie,3,2.37,7.11,Mobile Payment
+2025-02-11,Ciabatta,Mall Kiosk,Alice,7,3.96,27.72,Credit Card
+2024-11-16,Multigrain,Riverside,Bob,5,1.27,6.35,Cash
+2025-05-23,Rye Bread,Riverside,Bob,8,4.36,34.88,Debit Card
+2024-11-25,Sourdough,Downtown,Charlie,3,1.34,4.02,Debit Card
+2025-04-12,Rye Bread,High Street,Alice,5,4.43,22.15,Debit Card
+2025-05-09,Sourdough,Riverside,Bob,7,3.48,24.36,Debit Card
+2024-08-19,Sourdough,Uptown,Diana,4,2.3,9.2,Cash
+2024-08-09,Ciabatta,Mall Kiosk,George,1,1.99,1.99,Credit Card
+2024-09-20,Ciabatta,Suburban,George,6,4.63,27.78,Credit Card
+2025-06-04,Sourdough,Suburban,Alice,10,3.1,31.0,Cash
+2025-04-19,White Bread,Uptown,Diana,8,2.93,23.44,Cash
+2025-04-29,White Bread,Central Market,George,5,2.99,14.95,Mobile Payment
+2024-08-12,Rye Bread,Uptown,Fiona,4,2.76,11.04,Debit Card
+2025-08-02,Whole Wheat,Downtown,George,8,1.99,15.92,Debit Card
+2025-04-19,Ciabatta,Mall Kiosk,Alice,6,2.7,16.2,Credit Card
+2025-07-27,Ciabatta,Uptown,Charlie,6,1.97,11.82,Debit Card
+2025-07-14,Multigrain,Central Market,Diana,10,2.4,24.0,Credit Card
+2024-09-09,Rye Bread,Riverside,Alice,6,4.5,27.0,Cash
+2025-04-25,Sourdough,High Street,Fiona,10,1.14,11.4,Mobile Payment
+2024-08-22,Sourdough,High Street,Eli,1,4.5,4.5,Debit Card
+2024-10-04,Baguette,High Street,Fiona,1,2.97,2.97,Debit Card
+2024-12-29,Ciabatta,High Street,George,6,4.2,25.2,Debit Card
+2025-06-04,Whole Wheat,Central Market,George,3,4.15,12.45,Mobile Payment
+2024-09-28,Baguette,Central Market,Bob,1,4.48,4.48,Credit Card
+2025-06-29,Baguette,High Street,Charlie,7,3.6,25.2,Credit Card
+2025-06-19,Baguette,High Street,Alice,8,3.06,24.48,Credit Card
+2025-07-17,Rye Bread,Central Market,Fiona,10,3.16,31.6,Debit Card
+2024-09-06,Sourdough,Riverside,Alice,3,4.83,14.49,Credit Card
+2024-11-06,Multigrain,Mall Kiosk,George,6,2.37,14.22,Debit Card
+2025-07-11,Multigrain,Suburban,George,8,2.39,19.12,Credit Card
+2025-04-06,Multigrain,Central Market,Charlie,3,3.55,10.65,Debit Card
+2025-07-24,Baguette,Downtown,George,4,4.61,18.44,Credit Card
+2025-07-21,Rye Bread,Downtown,Eli,1,1.43,1.43,Debit Card
+2025-07-16,Ciabatta,Riverside,Bob,4,2.39,9.56,Debit Card
+2025-01-02,Ciabatta,High Street,Bob,6,1.96,11.76,Cash
+2024-08-12,Multigrain,Mall Kiosk,Bob,4,3.03,12.12,Debit Card
+2025-01-15,Multigrain,Mall Kiosk,George,6,3.7,22.2,Mobile Payment
+2025-07-21,White Bread,Central Market,Alice,3,3.03,9.09,Debit Card
+2025-05-20,Rye Bread,Downtown,Fiona,8,3.38,27.04,Debit Card
+2025-02-15,White Bread,Mall Kiosk,Fiona,2,2.93,5.86,Debit Card
+2024-11-09,Multigrain,High Street,Diana,5,4.51,22.55,Debit Card
+2025-03-24,White Bread,Suburban,Charlie,2,2.95,5.9,Credit Card
+2025-03-24,Baguette,Suburban,Fiona,5,2.12,10.6,Cash
+2024-09-02,Whole Wheat,Mall Kiosk,Charlie,2,3.61,7.22,Cash
+2024-08-10,Rye Bread,High Street,Bob,5,1.97,9.85,Cash
+2024-08-14,Ciabatta,High Street,Charlie,4,3.68,14.72,Debit Card
+2025-07-21,Multigrain,Downtown,Charlie,8,3.8,30.4,Credit Card
+2024-08-08,Whole Wheat,Downtown,Bob,5,4.26,21.3,Credit Card
+2024-12-24,Baguette,Mall Kiosk,Fiona,9,1.41,12.69,Credit Card
+2024-09-19,Rye Bread,Riverside,Diana,1,2.48,2.48,Credit Card
+2024-11-06,Whole Wheat,Central Market,Diana,10,3.58,35.8,Credit Card
+2025-02-20,Multigrain,Downtown,George,7,3.72,26.04,Debit Card
+2024-10-06,Ciabatta,Mall Kiosk,Bob,6,1.19,7.14,Mobile Payment
+2024-08-21,Ciabatta,Riverside,Fiona,2,4.65,9.3,Debit Card
+2025-05-13,Multigrain,Uptown,Bob,8,3.35,26.8,Cash
+2025-03-13,Ciabatta,Suburban,Fiona,2,3.04,6.08,Cash
+2025-04-11,Baguette,Mall Kiosk,Eli,6,4.99,29.94,Debit Card
+2024-09-06,Baguette,Uptown,Fiona,3,1.71,5.13,Cash
+2025-06-13,Baguette,Suburban,Alice,2,4.02,8.04,Credit Card
+2025-07-19,Multigrain,Riverside,George,9,3.14,28.26,Credit Card
+2025-07-13,Rye Bread,Mall Kiosk,Bob,4,3.59,14.36,Debit Card
+2025-04-29,White Bread,Riverside,Bob,2,4.56,9.12,Credit Card
+2025-05-06,Rye Bread,Riverside,Eli,3,4.92,14.76,Debit Card
+2025-01-08,Sourdough,Downtown,Bob,1,3.2,3.2,Cash
+2025-01-07,Whole Wheat,Central Market,Charlie,1,1.14,1.14,Debit Card
+2025-03-28,Ciabatta,Mall Kiosk,Diana,8,3.3,26.4,Mobile Payment
+2024-08-21,Rye Bread,Suburban,Fiona,7,2.01,14.07,Mobile Payment
+2025-08-04,Baguette,Suburban,Diana,5,1.57,7.85,Mobile Payment
+2025-04-28,White Bread,Uptown,George,4,2.28,9.12,Mobile Payment
+2025-04-01,Baguette,Downtown,George,8,4.61,36.88,Credit Card
+2025-07-08,Baguette,Mall Kiosk,Alice,6,4.34,26.04,Debit Card
+2025-08-05,Sourdough,Uptown,Eli,5,4.18,20.9,Cash
+2024-09-12,Ciabatta,Downtown,Fiona,7,1.72,12.04,Debit Card
+2025-01-24,White Bread,High Street,Bob,4,2.05,8.2,Credit Card
+2024-10-04,Rye Bread,Downtown,Alice,2,4.85,9.7,Mobile Payment
+2025-02-09,Multigrain,Central Market,Diana,5,1.17,5.85,Debit Card
+2025-05-07,Whole Wheat,Central Market,Diana,3,4.9,14.7,Mobile Payment
+2024-10-10,Sourdough,Suburban,Alice,4,4.24,16.96,Debit Card
+2025-03-22,Baguette,Central Market,Eli,3,2.17,6.51,Debit Card
+2024-09-22,White Bread,High Street,George,10,2.71,27.1,Credit Card
+2025-04-07,Ciabatta,Riverside,Charlie,6,2.68,16.08,Cash
+2025-01-05,Multigrain,Uptown,Fiona,3,3.49,10.47,Mobile Payment
+2025-02-16,White Bread,Central Market,Eli,1,4.14,4.14,Credit Card
+2024-11-11,Rye Bread,Mall Kiosk,Fiona,6,3.97,23.82,Mobile Payment
+2025-01-12,White Bread,Uptown,Fiona,8,2.02,16.16,Debit Card
+2025-01-19,Baguette,Mall Kiosk,Diana,8,3.21,25.68,Credit Card
+2024-09-04,Multigrain,Downtown,Fiona,7,4.08,28.56,Credit Card
+2024-12-04,White Bread,Suburban,Diana,10,1.18,11.8,Credit Card
+2025-03-23,White Bread,Riverside,Bob,5,4.57,22.85,Credit Card
+2024-11-08,Ciabatta,Downtown,Eli,8,3.5,28.0,Credit Card
+2025-02-06,Whole Wheat,Riverside,Diana,9,3.81,34.29,Debit Card
+2025-05-11,Whole Wheat,Suburban,Charlie,10,3.75,37.5,Cash
+2024-09-23,Whole Wheat,Riverside,Bob,2,3.08,6.16,Credit Card
+2024-09-10,Sourdough,Downtown,Alice,2,3.4,6.8,Mobile Payment
+2024-08-11,White Bread,Riverside,Eli,5,2.4,12.0,Credit Card
+2024-09-03,Baguette,High Street,Charlie,7,2.13,14.91,Mobile Payment
+2024-12-10,White Bread,High Street,Eli,1,3.24,3.24,Cash
+2024-12-24,White Bread,Suburban,Fiona,2,2.08,4.16,Debit Card
+2024-08-21,Whole Wheat,Downtown,Charlie,8,4.91,39.28,Credit Card
+2024-11-12,Multigrain,Suburban,George,3,2.34,7.02,Cash
+2025-05-04,Baguette,Central Market,Fiona,7,4.72,33.04,Mobile Payment
+2025-03-31,Multigrain,High Street,George,6,4.35,26.1,Debit Card
+2024-12-26,Baguette,Central Market,Eli,4,1.69,6.76,Debit Card
+2025-04-13,Multigrain,Mall Kiosk,Bob,5,4.91,24.55,Mobile Payment
+2025-08-07,Sourdough,Suburban,Fiona,2,3.48,6.96,Mobile Payment
+2024-11-30,Whole Wheat,Mall Kiosk,George,5,2.57,12.85,Debit Card
+2025-08-04,Baguette,High Street,Eli,5,1.37,6.85,Mobile Payment
+2025-06-15,Sourdough,Riverside,George,7,2.03,14.21,Cash
+2024-12-10,Baguette,Riverside,Diana,1,4.18,4.18,Mobile Payment
+2024-10-22,Ciabatta,Riverside,Bob,4,1.77,7.08,Credit Card
+2024-12-31,Multigrain,Uptown,George,10,1.1,11.0,Cash
+2025-06-12,Rye Bread,Downtown,Bob,5,3.35,16.75,Mobile Payment
+2025-07-14,Ciabatta,Mall Kiosk,George,1,1.1,1.1,Credit Card
+2025-05-06,Rye Bread,Central Market,Charlie,10,2.82,28.2,Debit Card
+2025-01-17,White Bread,Suburban,Diana,4,3.97,15.88,Credit Card
+2025-01-07,Rye Bread,Mall Kiosk,Alice,8,2.46,19.68,Credit Card
+2024-09-23,Sourdough,Downtown,Fiona,10,4.84,48.4,Cash
+2025-03-19,Rye Bread,Mall Kiosk,Diana,10,4.03,40.3,Debit Card
+2024-09-06,Baguette,Suburban,Diana,6,2.93,17.58,Credit Card
+2025-06-10,Whole Wheat,Uptown,Charlie,2,3.15,6.3,Cash
+2024-09-03,Ciabatta,Suburban,Eli,3,1.31,3.93,Cash
+2025-07-31,Rye Bread,Central Market,Charlie,1,3.25,3.25,Debit Card
+2025-02-19,Baguette,Central Market,Eli,2,3.28,6.56,Mobile Payment
+2024-09-01,Sourdough,Suburban,Fiona,8,3.07,24.56,Cash
+2024-09-12,Whole Wheat,High Street,Fiona,9,3.67,33.03,Credit Card
+2024-12-18,Ciabatta,High Street,George,6,1.92,11.52,Debit Card
+2025-05-18,Baguette,Uptown,Diana,7,4.32,30.24,Mobile Payment
+2024-12-27,Sourdough,Central Market,Alice,3,2.55,7.65,Credit Card
+2025-02-18,Multigrain,High Street,Fiona,7,4.7,32.9,Debit Card
+2024-11-21,Baguette,Downtown,Eli,6,3.21,19.26,Mobile Payment
+2024-08-27,Rye Bread,Downtown,Charlie,10,2.34,23.4,Credit Card
+2025-07-10,Sourdough,Suburban,George,4,1.13,4.52,Cash
+2025-08-02,Multigrain,Downtown,Eli,10,1.98,19.8,Mobile Payment
+2024-10-10,Ciabatta,Uptown,Fiona,4,4.37,17.48,Debit Card
+2025-05-27,Whole Wheat,Uptown,George,5,1.14,5.7,Debit Card
+2025-05-05,Whole Wheat,Mall Kiosk,Eli,9,1.5,13.5,Cash
+2025-01-03,Sourdough,Downtown,Alice,1,4.51,4.51,Credit Card
+2025-04-19,Ciabatta,High Street,George,8,4.64,37.12,Debit Card
+2025-01-25,Ciabatta,High Street,Charlie,4,4.96,19.84,Debit Card
+2024-10-12,Ciabatta,High Street,Eli,4,4.68,18.72,Credit Card
+2025-04-20,Multigrain,Riverside,Charlie,2,1.77,3.54,Credit Card
+2025-03-04,Rye Bread,Central Market,Charlie,10,4.39,43.9,Credit Card
+2024-08-11,Baguette,Downtown,Fiona,3,4.84,14.52,Debit Card
+2025-02-07,Rye Bread,Riverside,Diana,8,4.9,39.2,Mobile Payment
+2025-02-05,Baguette,Riverside,Diana,3,4.54,13.62,Credit Card
+2024-08-18,Rye Bread,Suburban,Bob,6,4.89,29.34,Credit Card
+2024-10-24,Sourdough,Uptown,Fiona,4,1.51,6.04,Credit Card
+2025-03-23,White Bread,Mall Kiosk,Diana,10,2.08,20.8,Cash
+2024-10-22,White Bread,Riverside,Charlie,9,2.75,24.75,Cash
+2024-12-12,Rye Bread,Riverside,Bob,2,4.74,9.48,Mobile Payment
+2025-02-19,Rye Bread,Suburban,Charlie,10,3.97,39.7,Cash
+2025-01-06,Sourdough,Mall Kiosk,Bob,4,4.56,18.24,Cash
+2025-04-23,Whole Wheat,High Street,George,8,3.05,24.4,Mobile Payment
+2025-04-16,Ciabatta,High Street,George,7,3.45,24.15,Mobile Payment
+2025-06-02,Whole Wheat,Riverside,Bob,7,2.61,18.27,Mobile Payment
+2024-12-17,Sourdough,Uptown,Charlie,5,1.43,7.15,Cash
+2025-03-18,White Bread,Mall Kiosk,Eli,3,1.24,3.72,Credit Card
